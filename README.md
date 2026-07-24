@@ -1,33 +1,53 @@
-# Naman-Behl
+<h1 align="center">Naman Behl</h1>
 
-# Hi, I'm Naman 👋
+<p align="center">
+  <strong>Product-minded data & AI builder</strong><br/>
+  I turn messy decisions, scattered signals, and repetitive workflows into products people can actually use.
+</p>
 
-I study Information Sciences and Data Science at the University of Illinois (minor in CS and Economics). I care about building things with data that actually get used — not just models that sit in notebooks.
+<p align="center">
+  Information Sciences + Data Science @ UIUC · CS & Economics<br/>
+  <a href="https://www.linkedin.com/in/namanbehl">LinkedIn</a> ·
+  <a href="https://substack.com/@namanbehl">Let Data Speak</a> ·
+  <a href="mailto:nbehl2@illinois.edu">Email</a>
+</p>
 
-## What I'm Working On
+---
 
-- **[Let Data Speak](https://substack.com/@namanbehl)** — a weekly publication where I pick an industry, find a commonly repeated assumption, and run the numbers to see if it holds up. 6 issues in, one per week.
-- **Scheduling AI** — a constraint-based engine that scheduled 384 games across 5 tournaments, 84 teams, and 80+ conflicts without a single clash.
-- Competing on the **Illinois Data Science Club** competition team for the Data Dive Illinois.
-- Competing in the Statistics Datathon hosted by UIUC in partnership with Synchrony Financial
+### What I build
 
-## Background
+I like the layer where data becomes a decision: finding the real user problem, designing the system around it, and shipping the interface that makes the answer useful.
 
-Last summer I interned at **Kinesso (MENA)** as a data science intern, where I built an NLP-powered analytics agent that let marketing and tech teams query large datasets in plain English and get back real-time insights and strategy recommendations. Before that I spent time at **Paramount Computer Systems** in Dubai inside their Security Operations Center.
+| Project | What it is | The interesting problem |
+|---|---|---|
+| **[Pull Up](https://github.com/Namzy100/pull-up)** | A live campus nightlife signal that answers one question: *where is everyone actually going tonight?* | Turning weak, noisy social signals into a useful recommendation—and abstaining when confidence is low. |
+| **[Apex](https://github.com/Namzy100/Apex-Health-Dashboard)** | A personal decision system that connects plans, behavior, memory, and reflection. | Making an AI assistant feel contextual and earned rather than generic or hard-coded. |
+| **[Sprintflow](https://github.com/Namzy100/sprintflow)** | A focused execution product for turning ambiguous work into visible momentum. | Designing a workflow that reduces planning overhead without becoming another task manager. |
+| **[Campaign Strategy Advisor](https://github.com/Namzy100/marketing-advisor)** | An AI thought partner for marketing budget allocation, backed by an adstock-and-saturation model. | Helping marketers understand tradeoffs and own the strategy instead of accepting a black-box answer. |
 
-I also represented the UAE in tennis and led my college cricket team. And I wrote a poetry collection once — [Me/Who? An Odyssey of Conflicts](https://www.amazon.com) — which has nothing to do with data science, all of this together though makes me - ME.
+### Work that shaped how I think
 
-## Stack
+- At **Kinesso MENA**, I built an NLP-powered analytics agent that let marketing and technology teams query large datasets in plain English and turn the results into recommendations.
+- I built a **constraint-based scheduling engine** that placed 384 games across five tournaments, 84 teams, and 80+ conflicts without a clash.
+- Through **Let Data Speak**, I test familiar industry claims against data and write down what survives.
+- Sport is part of the operating system too: I represented the UAE in tennis, play competitive cricket, and work as a sports statistician.
 
-```python
-languages  = ["Python", "SQL", "R", "Java", "C++"]
-libraries  = ["Pandas", "NumPy", "scikit-learn", "Matplotlib"]
-other      = ["React", "Firebase", "MongoDB", "Express.js"]
-currently  = "Learning more about ML in production and operational analytics"
+### How I work
+
+```text
+Start with the decision → find the signal → model the tradeoffs → ship the smallest useful loop
 ```
 
-## Find Me
+My current toolkit includes Python, SQL, TypeScript, React, Next.js, FastAPI, Supabase, scikit-learn, and the usual data stack. I care more about choosing the right tool—and validating the behavior—than collecting logos.
 
-- 📬 nbehl2@illinois.edu
-- 📝 [Let Data Speak on Substack](https://substack.com/@namanbehl)
-- 💼 [LinkedIn](https://www.linkedin.com/in/namanbehl)
+### Recent work
+
+<!-- RECENT-WORK:START -->
+This section updates automatically as public work is shipped.
+<!-- RECENT-WORK:END -->
+
+---
+
+<p align="center">
+  I am always interested in ambitious product, data, and AI problems—especially the ones that are still a little messy.
+</p>
